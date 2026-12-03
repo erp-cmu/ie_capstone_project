@@ -11,15 +11,14 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "capstone_project",
-# 		"logo": "/assets/capstone_project/logo.png",
-# 		"title": "Capstone Project",
-# 		"route": "/capstone_project",
-# 		"has_permission": "capstone_project.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "capstone_project",
+		"logo": "/assets/capstone_project/ie_capstone.png",
+		"title": "IE Capstone",
+		"route": "/desk/ie-capstone/cap-eval",
+	}
+]
 
 # Includes in <head>
 # ------------------
