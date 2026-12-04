@@ -30,7 +30,7 @@ export default defineConfig({
     include: ['frappe-ui > feather-icons', 'debug', 'interactjs'],
   },
   build: {
-    outDir: '../capstone_project/public/frontend',
+    outDir: '../ie_capstone_project/public/frontend',
     emptyOutDir: true,
     target: 'es2015',
   },

@@ -7,7 +7,7 @@ import { call } from 'frappe-ui';
 
 async function getEvals(employeeName: string) {
   try {
-    const url = 'capstone_project.api.eval.get_eval_data';
+    const url = 'ie_capstone_project.api.eval.get_eval_data';
     const evals = await call(url, {
       method: 'POST',
       employee_name: employeeName,
@@ -21,7 +21,7 @@ async function getEvals(employeeName: string) {
 
 async function updateScore(payload: UpdateScoreParams) {
   try {
-    const url = 'capstone_project.api.eval.edit_score_value';
+    const url = 'ie_capstone_project.api.eval.edit_score_value';
     const response = await call(url, {
       method: 'POST',
       name: payload.name,

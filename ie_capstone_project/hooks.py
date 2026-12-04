@@ -1,4 +1,4 @@
-app_name = "capstone_project"
+app_name = "ie_capstone_project"
 app_title = "Capstone Project"
 app_publisher = "IE"
 app_description = "Capstone Project"
@@ -13,8 +13,8 @@ app_license = "mit"
 # Each item in the list will be shown as an app in the apps page
 add_to_apps_screen = [
 	{
-		"name": "capstone_project",
-		"logo": "/assets/capstone_project/ie_capstone.png",
+		"name": "ie_capstone_project",
+		"logo": "/assets/ie_capstone_project/ie_capstone.png",
 		"title": "IE Capstone",
 		"route": "/desk/ie-capstone/cap-eval",
 	}
@@ -24,15 +24,15 @@ add_to_apps_screen = [
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/capstone_project/css/capstone_project.css"
-# app_include_js = "/assets/capstone_project/js/capstone_project.js"
+# app_include_css = "/assets/ie_capstone_project/css/ie_capstone_project.css"
+# app_include_js = "/assets/ie_capstone_project/js/ie_capstone_project.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/capstone_project/css/capstone_project.css"
-# web_include_js = "/assets/capstone_project/js/capstone_project.js"
+# web_include_css = "/assets/ie_capstone_project/css/ie_capstone_project.css"
+# web_include_js = "/assets/ie_capstone_project/js/ie_capstone_project.js"
 
 # include custom scss in every website theme (without file extension ".scss")
-# website_theme_scss = "capstone_project/public/scss/website"
+# website_theme_scss = "ie_capstone_project/public/scss/website"
 
 # include js, css files in header of web form
 # webform_include_js = {"doctype": "public/js/doctype.js"}
@@ -50,7 +50,7 @@ add_to_apps_screen = [
 # Svg Icons
 # ------------------
 # include app icons in desk
-# app_include_icons = "capstone_project/public/icons.svg"
+# app_include_icons = "ie_capstone_project/public/icons.svg"
 
 # Home Pages
 # ----------
@@ -77,55 +77,55 @@ add_to_apps_screen = [
 
 # add methods and filters to jinja environment
 # jinja = {
-# 	"methods": "capstone_project.utils.jinja_methods",
-# 	"filters": "capstone_project.utils.jinja_filters"
+# 	"methods": "ie_capstone_project.utils.jinja_methods",
+# 	"filters": "ie_capstone_project.utils.jinja_filters"
 # }
 
 # Installation
 # ------------
 
-# before_install = "capstone_project.install.before_install"
-# after_install = "capstone_project.install.after_install"
+# before_install = "ie_capstone_project.install.before_install"
+# after_install = "ie_capstone_project.install.after_install"
 
 # Uninstallation
 # ------------
 
-# before_uninstall = "capstone_project.uninstall.before_uninstall"
-# after_uninstall = "capstone_project.uninstall.after_uninstall"
+# before_uninstall = "ie_capstone_project.uninstall.before_uninstall"
+# after_uninstall = "ie_capstone_project.uninstall.after_uninstall"
 
 # Integration Setup
 # ------------------
 # To set up dependencies/integrations with other apps
 # Name of the app being installed is passed as an argument
 
-# before_app_install = "capstone_project.utils.before_app_install"
-# after_app_install = "capstone_project.utils.after_app_install"
+# before_app_install = "ie_capstone_project.utils.before_app_install"
+# after_app_install = "ie_capstone_project.utils.after_app_install"
 
 # Integration Cleanup
 # -------------------
 # To clean up dependencies/integrations with other apps
 # Name of the app being uninstalled is passed as an argument
 
-# before_app_uninstall = "capstone_project.utils.before_app_uninstall"
-# after_app_uninstall = "capstone_project.utils.after_app_uninstall"
+# before_app_uninstall = "ie_capstone_project.utils.before_app_uninstall"
+# after_app_uninstall = "ie_capstone_project.utils.after_app_uninstall"
 
 # Build
 # ------------------
 # To hook into the build process
 
-# after_build = "capstone_project.build.after_build"
+# after_build = "ie_capstone_project.build.after_build"
 
 # Desk Notifications
 # ------------------
 # See frappe.core.notifications.get_notification_config
 
-# notification_config = "capstone_project.notifications.get_notification_config"
+# notification_config = "ie_capstone_project.notifications.get_notification_config"
 
 # Awesome Bar
 # -----------
 # Extra search results: list of dicts with label, description, route, index.
 # route: ["List", "ToDo"], "/desk/docs/some/page", or "https://example.com"
-# awesomebar_search = ["capstone_project.search.awesomebar_results"]
+# awesomebar_search = ["ie_capstone_project.search.awesomebar_results"]
 
 # Permissions
 # -----------
@@ -156,47 +156,47 @@ add_to_apps_screen = [
 
 # scheduler_events = {
 # 	"all": [
-# 		"capstone_project.tasks.all"
+# 		"ie_capstone_project.tasks.all"
 # 	],
 # 	"daily": [
-# 		"capstone_project.tasks.daily"
+# 		"ie_capstone_project.tasks.daily"
 # 	],
 # 	"hourly": [
-# 		"capstone_project.tasks.hourly"
+# 		"ie_capstone_project.tasks.hourly"
 # 	],
 # 	"weekly": [
-# 		"capstone_project.tasks.weekly"
+# 		"ie_capstone_project.tasks.weekly"
 # 	],
 # 	"monthly": [
-# 		"capstone_project.tasks.monthly"
+# 		"ie_capstone_project.tasks.monthly"
 # 	],
 # }
 
 # Testing
 # -------
 
-# before_tests = "capstone_project.install.before_tests"
+# before_tests = "ie_capstone_project.install.before_tests"
 
 # Extend DocType Class
 # ------------------------------
 #
 # Specify custom mixins to extend the standard doctype controller.
 # extend_doctype_class = {
-# 	"Task": "capstone_project.custom.task.CustomTaskMixin"
+# 	"Task": "ie_capstone_project.custom.task.CustomTaskMixin"
 # }
 
 # Overriding Methods
 # ------------------------------
 #
 # override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "capstone_project.event.get_events"
+# 	"frappe.desk.doctype.event.event.get_events": "ie_capstone_project.event.get_events"
 # }
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
 # override_doctype_dashboards = {
-# 	"Task": "capstone_project.task.get_dashboard_data"
+# 	"Task": "ie_capstone_project.task.get_dashboard_data"
 # }
 
 # exempt linked doctypes from being automatically cancelled
@@ -210,13 +210,13 @@ add_to_apps_screen = [
 
 # Request Events
 # ----------------
-# before_request = ["capstone_project.utils.before_request"]
-# after_request = ["capstone_project.utils.after_request"]
+# before_request = ["ie_capstone_project.utils.before_request"]
+# after_request = ["ie_capstone_project.utils.after_request"]
 
 # Job Events
 # ----------
-# before_job = ["capstone_project.utils.before_job"]
-# after_job = ["capstone_project.utils.after_job"]
+# before_job = ["ie_capstone_project.utils.before_job"]
+# after_job = ["ie_capstone_project.utils.after_job"]
 
 # User Data Protection
 # --------------------
@@ -246,7 +246,7 @@ add_to_apps_screen = [
 # --------------------------------
 
 # auth_hooks = [
-# 	"capstone_project.auth.validate"
+# 	"ie_capstone_project.auth.validate"
 # ]
 
 # Automatically update python controller files with type annotations for this app.

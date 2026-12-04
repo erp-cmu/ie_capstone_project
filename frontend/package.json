@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/assets/capstone_project/frontend/ && yarn copy-html-entry",
+    "build": "vite build --base=/assets/ie_capstone_project/frontend/ && yarn copy-html-entry",
     "preview": "vite preview",
-    "copy-html-entry": "cp ../capstone_project/public/frontend/index.html ../capstone_project/www/capstone.html"
+    "copy-html-entry": "cp ../ie_capstone_project/public/frontend/index.html ../ie_capstone_project/www/capstone.html"
   },
   "dependencies": {
     "@tanstack/vue-query": "^5.102.8",

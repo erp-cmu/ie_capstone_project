@@ -12,7 +12,7 @@ class CAPGroup(Document):
 	from typing import TYPE_CHECKING
 
 	if TYPE_CHECKING:
-		from capstone_project.capstone_project.doctype.cap_group_table.cap_group_table import CAPGroupTable
+		from ie_capstone_project.capstone_project.doctype.cap_group_table.cap_group_table import CAPGroupTable
 		from frappe.types import DF
 
 		advisor: DF.Link | None

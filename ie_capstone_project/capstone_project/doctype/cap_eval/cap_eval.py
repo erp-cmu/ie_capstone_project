@@ -15,8 +15,8 @@ class CAPEval(Document):
 	from typing import TYPE_CHECKING
 
 	if TYPE_CHECKING:
-		from capstone_project.capstone_project.doctype.cap_eval_list.cap_eval_list import CAPEvalList
-		from capstone_project.capstone_project.doctype.cap_eval_score.cap_eval_score import CAPEvalScore
+		from ie_capstone_project.capstone_project.doctype.cap_eval_list.cap_eval_list import CAPEvalList
+		from ie_capstone_project.capstone_project.doctype.cap_eval_score.cap_eval_score import CAPEvalScore
 		from frappe.types import DF
 
 		amended_from: DF.Link | None

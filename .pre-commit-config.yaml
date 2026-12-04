@@ -8,7 +8,7 @@ repos:
     rev: v6.0.0
     hooks:
       - id: trailing-whitespace
-        files: "capstone_project.*"
+        files: "ie_capstone_project.*"
         exclude: ".*json$|.*txt$|.*csv|.*md|.*svg"
       - id: check-merge-conflict
       - id: check-ast
@@ -38,11 +38,11 @@ repos:
         # Ignore any files that might contain jinja / bundles
         exclude: |
             (?x)^(
-                capstone_project/public/dist/.*|
+                ie_capstone_project/public/dist/.*|
                 .*node_modules.*|
                 .*boilerplate.*|
-                capstone_project/templates/includes/.*|
-                capstone_project/public/js/lib/.*
+                ie_capstone_project/templates/includes/.*|
+                ie_capstone_project/public/js/lib/.*
             )$
 
 
@@ -55,12 +55,12 @@ repos:
         # Ignore any files that might contain jinja / bundles
         exclude: |
             (?x)^(
-                capstone_project/public/dist/.*|
+                ie_capstone_project/public/dist/.*|
                 cypress/.*|
                 .*node_modules.*|
                 .*boilerplate.*|
-                capstone_project/templates/includes/.*|
-                capstone_project/public/js/lib/.*
+                ie_capstone_project/templates/includes/.*|
+                ie_capstone_project/public/js/lib/.*
             )$
 
 ci:

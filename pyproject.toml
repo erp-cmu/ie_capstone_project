@@ -1,5 +1,5 @@
 [project]
-name = "capstone_project"
+name = "ie_capstone_project"
 authors = [
     { name = "IE", email = "ie@cmu.com"}
 ]

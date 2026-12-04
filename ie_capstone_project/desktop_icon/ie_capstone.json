@@ -1,5 +1,5 @@
 {
- "app": "capstone_project",
+ "app": "ie_capstone_project",
  "bg_color": "gray",
  "creation": "2026-09-02 12:39:26.963521",
  "docstatus": 0,
@@ -9,7 +9,7 @@
  "idx": 0,
  "label": "IE Capstone",
  "link_type": "Workspace Sidebar",
- "logo_url": "/assets/capstone_project/ie_capstone.png",
+ "logo_url": "/assets/ie_capstone_project/ie_capstone.png",
  "modified": "2026-09-02 12:44:14.785768",
  "modified_by": "Administrator",
  "name": "IE Capstone",
