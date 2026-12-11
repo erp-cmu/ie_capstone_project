@@ -17,6 +17,7 @@ add_to_apps_screen = [
 		"logo": "/assets/ie_capstone_project/ie_capstone.png",
 		"title": "IE Capstone",
 		"route": "/desk/ie-capstone/cap-eval",
+		"has_permission": "ie_capstone_project.permissions.has_app_permission",
 	}
 ]
 
